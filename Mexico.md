@@ -16,27 +16,27 @@ Vanilla HOI4 provides only three minimal, single-entry placeholder groups (`MEX_
 
 | Group Tag | UI Selector Name | Division Types | Fallback Format |
 |:---|:---|:---|:---|
-| `MEX_INF_01` | Guardia Nacional Cristera | infantry | `%da Guardia Cristera` |
-| `MEX_CRI_CAV_01` | Cristero Cavalry & Charros | cavalry | `%da División de Caballería Cristera` |
+| `MEX_INF_01` | Cristero Guard | infantry | `%da Guardia Cristera` |
+| `MEX_CRI_CAV_01` | Cristero Cavalry | cavalry | `%da División de Caballería Cristera` |
 | `MEX_CRI_MNT_01` | Cristero Mountain Rangers | mountaineers | `%da División Serrana Cristera` |
-| `MEX_IMP_01` | Imperial Mexican Guard & Line Infantry | infantry | `%da División Imperial Mexicana` |
-| `MEX_IMP_CAV_01` | Imperial Cavalry & Hussars | cavalry, motorized | `%da División de Caballería Imperial` |
-| `MEX_IMP_ARM_01` | Imperial Armored Divisions | light_armor, medium_armor, heavy_armor, modern_armor, mechanized | `%da División Blindada Imperial` |
-| `MEX_PNR_01` | PNR Civic & Revolutionary Guards | infantry | `%da División Cívica del PNR` |
-| `MEX_SIN_01` | Synarchist Legions & Tercios (UNS) | infantry | `%da Legión Sinarquista` |
-| `MEX_CD_01` | Golden Shirts Shock Cavalry (ARM) | cavalry, motorized | `%da Brigada Dorada de Caballería` |
-| `MEX_CED_01` | Cedillista Traditionalist Militias | infantry, cavalry | `%da Brigada Cedillista` |
-| `MEX_HIS_01` | Hispanist & New Spain Tercios | infantry | `%dº Tercio Novohispano` |
-| `MEX_AZT_01` | Army of Anáhuac (Aztec Legions) | infantry | `%da División de Anáhuac` |
+| `MEX_IMP_01` | Imperial Guard | infantry | `%da División Imperial Mexicana` |
+| `MEX_IMP_CAV_01` | Imperial Cavalry | cavalry, motorized | `%da División de Caballería Imperial` |
+| `MEX_IMP_ARM_01` | Imperial Armor | light_armor, medium_armor, heavy_armor, modern_armor, mechanized | `%da División Blindada Imperial` |
+| `MEX_PNR_01` | PNR Civic Guards | infantry | `%da División Cívica del PNR` |
+| `MEX_SIN_01` | Synarchist Legions & Tercios | infantry | `%da Legión Sinarquista` |
+| `MEX_CD_01` | Golden Shirts Cavalry | cavalry, motorized | `%da Brigada Dorada de Caballería` |
+| `MEX_CED_01` | Cedillista Militias | infantry, cavalry | `%da Brigada Cedillista` |
+| `MEX_HIS_01` | Hispanist Tercios | infantry | `%dº Tercio Novohispano` |
+| `MEX_AZT_01` | Army of Anáhuac | infantry | `%da División de Anáhuac` |
 | `MEX_AZT_MNT_01` | Otontin Sierra Warriors | mountaineers | `%da Brigada Serrana Otontin` |
-| `MEX_REG_INF_01` | Mexican Army Infantry Divisions | infantry | `%da División de Infantería` |
-| `MEX_REG_CAV_01` | Mexican Army Cavalry Regiments | cavalry | `%dº Regimiento de Caballería` |
-| `MEX_REG_ARM_01` | Mexican Armored & Motorized Divisions | light_armor, medium_armor, heavy_armor, modern_armor, motorized, mechanized | `%da División Blindada` |
-| `MEX_REG_MAR_01` | Mexican Marine Battalions | marine | `%dº Batallón de Infantería de Marina` |
-| `MEX_GEN_INF_02` | Mexican Named Divisions (National Heroes) | infantry, motorized, mechanized | `%da División "Héroes de la Patria"` |
-| `MEX_GEN_MNT_01` | Mexican Mountain Divisions | mountaineers | `%da División de Montaña` |
-| `MEX_GEN_PAR_01` | Mexican Airborne & Paratrooper Divisions | paratrooper | `%da División Aerotransportada` |
-| `MEX_GEN_GAR_01` | Mexican Garrison & Homeland Defense Commands | infantry | `%da Brigada de Guarnición de Plaza` |
+| `MEX_REG_INF_01` | Infantry Divisions | infantry | `%da División de Infantería` |
+| `MEX_REG_CAV_01` | Cavalry Regiments | cavalry | `%dº Regimiento de Caballería` |
+| `MEX_REG_ARM_01` | Armored & Motorized Divisions | light_armor, medium_armor, heavy_armor, modern_armor, motorized, mechanized | `%da División Blindada` |
+| `MEX_REG_MAR_01` | Marine Battalions | marine | `%dº Batallón de Infantería de Marina` |
+| `MEX_GEN_INF_02` | Named Divisions (Heroes) | infantry, motorized, mechanized | `%da División "Héroes de la Patria"` |
+| `MEX_GEN_MNT_01` | Mountain Divisions | mountaineers | `%da División de Montaña` |
+| `MEX_GEN_PAR_01` | Airborne & Paratroopers | paratrooper | `%da División Aerotransportada` |
+| `MEX_GEN_GAR_01` | Garrison & Homeland Defense | infantry | `%da Brigada de Guarnición de Plaza` |
 
 ---
 
