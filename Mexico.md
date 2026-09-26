@@ -8,7 +8,7 @@
 
 In *Hearts of Iron IV: Man the Guns*, Mexico possesses one of the most dynamic and ideologically diverse alternate-history focus trees in the game. From the historic Cristero Rebellion and the institutional Calles Maximato to the restoration of the Third Mexican Empire, Catholic Synarchism (*Unión Nacional Sinarquista*), fascist Gold Shirts (*Acción Revolucionaria Mexicanista*), General Saturnino Cedillo's peasant rebellion, and radical neo-Aztec revanchism (*Recuperación de Aztlán*), Mexico can follow vastly different trajectories.
 
-Vanilla HOI4 provides only three minimal, single-entry placeholder groups (`MEX_INF_01`, `MEX_INF_02`, `MEX_INF_03`). INEX comprehensively expands Mexico with **17 dedicated namelist groups**, overriding the vanilla Cristero placeholder and providing immersive, linguistically verified designations across reactionary, imperial, paramilitary, nativist, and regular armed forces branches.
+Vanilla HOI4 provides only three minimal, single-entry placeholder groups (`MEX_INF_01`, `MEX_INF_02`, `MEX_INF_03`). INEX comprehensively expands Mexico with **21 dedicated namelist groups**, overriding the vanilla Cristero placeholder and providing immersive, linguistically verified designations across reactionary, imperial, paramilitary, nativist, and regular armed forces branches.
 
 ---
 
@@ -33,6 +33,10 @@ Vanilla HOI4 provides only three minimal, single-entry placeholder groups (`MEX_
 | `MEX_REG_CAV_01` | Mexican Army Cavalry Regiments | cavalry | `%dº Regimiento de Caballería` |
 | `MEX_REG_ARM_01` | Mexican Armored & Motorized Divisions | light_armor, medium_armor, heavy_armor, modern_armor, motorized, mechanized | `%da División Blindada` |
 | `MEX_REG_MAR_01` | Mexican Marine Battalions | marine | `%dº Batallón de Infantería de Marina` |
+| `MEX_GEN_INF_02` | Mexican Named Divisions (National Heroes) | infantry, motorized, mechanized | `%da División "Héroes de la Patria"` |
+| `MEX_GEN_MNT_01` | Mexican Mountain Divisions | mountaineers | `%da División de Montaña` |
+| `MEX_GEN_PAR_01` | Mexican Airborne & Paratrooper Divisions | paratrooper | `%da División Aerotransportada` |
+| `MEX_GEN_GAR_01` | Mexican Garrison & Homeland Defense Commands | infantry | `%da Brigada de Guarnición de Plaza` |
 
 ---
 
@@ -74,3 +78,12 @@ Unlocked via the Man the Guns revanchist and Aztec revival focus path (*Aztec Ea
 - **`MEX_REG_CAV_01` — Mexican Army Cavalry Regiments**: Historical cavalry numbering system covering peacetime and mobilized horse cavalry regiments (1er–30º Regimiento).
 - **`MEX_REG_ARM_01` — Mexican Armored & Motorized Divisions**: Modern armored, motorized, and mechanized cavalry formations.
 - **`MEX_REG_MAR_01` — Mexican Marine Battalions**: Naval infantry battalions protecting Mexico's Gulf and Pacific coastlines.
+
+### 7. Generic & Specialized Formations (Universal Ideology)
+
+Usable by any Mexican government regardless of completed focuses:
+- **`MEX_GEN_INF_02` — Mexican Named Divisions (National Heroes)**: Full divisions honoring Mexico's historical military commanders and revolutionary leaders (General Ignacio Zaragoza, Padre Miguel Hidalgo, Generalísimo José María Morelos, Benito Juárez, General Vicente Guerrero, Pancho Villa, Emiliano Zapata, Álvaro Obregón, Lázaro Cárdenas, etc.).
+- **`MEX_GEN_MNT_01` — Mexican Mountain Divisions**: Specialized alpine formations named after Mexico's mountain systems (*Sierra Madre Occidental*, *Sierra Madre Oriental*, *Eje Neovolcánico*, *Sierra Gorda*, *Altos de Chiapas*).
+- **`MEX_GEN_PAR_01` — Mexican Airborne & Paratrooper Divisions**: Airborne battalions and brigades inspired by the historic *Brigada de Fusileros Paracaidistas*.
+- **`MEX_GEN_GAR_01` — Mexican Garrison & Homeland Defense Commands**: Port, fortress, and border defense commands for strategic coastal cities and frontiers (*Veracruz / San Juan de Ulúa*, *Tampico*, *Ciudad Juárez*, *Tijuana*, *Acapulco*, *Mazatlán*, *Salina Cruz*).
+
