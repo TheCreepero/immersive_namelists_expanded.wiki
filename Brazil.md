@@ -52,6 +52,10 @@ Vanilla's only scripted reference, `BRA_FL_01`, is commented out in `common/nati
 | `BRA_DEM_02` | Volunteer Battalions | militia | `%dº Batalhão de Voluntários` | Democratic only |
 | `BRA_IMP_01` | Imperial Guard Divisions | infantry | `%dª Divisão Imperial` | Neutrality only |
 | `BRA_IMP_02` | Patriotic Volunteer Corps | militia | `%dº Corpo de Voluntários da Pátria` | Neutrality only |
+| `BRA_CAC_01` | Chasseur Battalions | infantry | `%dº Batalhão de Caçadores` | All governments |
+| `BRA_RCM_01` | Mechanized Cavalry Regiments | mechanized, cavalry, light_armor | `%dº Regimento de Cavalaria Mecanizada` | All governments |
+| `BRA_RIV_01` | Riverine Battalions | marine, infantry | `%dº Batalhão de Operações Ribeirinhas` | All governments |
+| `BRA_ART_01` | Field Artillery Regiments | artillery | `%dº Regimento de Artilharia de Campanha` | All governments |
 
 ---
 
@@ -826,6 +830,151 @@ Voluntários da Pátria, raised by Decree 3.371 of 7 January 1865 for the Paragu
 | 13 | *%dº Corpo de Voluntários da Pátria "Paraná"* |
 | 14 | *%dº Corpo de Voluntários da Pátria "Santa Catarina"* |
 | 15 | *%dº Corpo de Voluntários da Pátria "Mato Grosso"* |
+
+
+### `BRA_CAC_01` — Chasseur Battalions
+Independent light infantry battalions stationed across Brazilian states and territories (1921-1922 Calógeras OOB and WWII mobilization units).
+
+35 entries:
+
+| # | Name |
+|:--|:---|
+| 1 | *%dº Batalhão de Caçadores "Petrópolis"* |
+| 2 | *%dº Batalhão de Caçadores "Martim Afonso"* |
+| 3 | *%dº Batalhão de Caçadores "Tibúrcio"* |
+| 4 | *%dº Batalhão de Caçadores "São Paulo"* |
+| 5 | *%dº Batalhão de Caçadores "Lorena"* |
+| 6 | *%dº Batalhão de Caçadores "Ipameri"* |
+| 7 | *%dº Batalhão de Caçadores "Porto Alegre"* |
+| 8 | *%dº Batalhão de Caçadores "São Leopoldo"* |
+| 9 | *%dº Batalhão de Caçadores "Pelotas"* |
+| 10 | *%dº Batalhão de Caçadores "Goiás"* |
+| 11 | *%dº Batalhão de Caçadores "Diamantina"* |
+| 12 | *%dº Batalhão de Caçadores "Curvelo"* |
+| 13 | *%dº Batalhão de Caçadores "Joinville"* |
+| 14 | *%dº Batalhão de Caçadores "Florianópolis"* |
+| 15 | *%dº Batalhão de Caçadores "Curitiba"* |
+| 16 | *%dº Batalhão de Caçadores "Cuiabá"* |
+| 17 | *%dº Batalhão de Caçadores "Corumbá"* |
+| 18 | *%dº Batalhão de Caçadores "Campo Grande"* |
+| 19 | *%dº Batalhão de Caçadores "Pirajá"* |
+| 20 | *%dº Batalhão de Caçadores "Maceió"* |
+| 21 | *%dº Batalhão de Caçadores "Natal"* |
+| 22 | *%dº Batalhão de Caçadores "Paraíba"* |
+| 23 | *%dº Batalhão de Caçadores "Fortaleza"* |
+| 24 | *%dº Batalhão de Caçadores "Barão de Caxias"* |
+| 25 | *%dº Batalhão de Caçadores "Teresina"* |
+| 26 | *%dº Batalhão de Caçadores "Belém"* |
+| 27 | *%dº Batalhão de Caçadores "Manaus"* |
+| 28 | *%dº Batalhão de Caçadores "Aracaju"* |
+| 29 | *%dº Batalhão de Caçadores "Potiguar"* |
+| 30 | *%dº Batalhão de Caçadores "Fernando de Noronha"* |
+| 31 | *%dº Batalhão de Caçadores "Campina Grande"* |
+| 32 | *%dº Batalhão de Caçadores "Blumenau"* |
+| 33 | *%dº Batalhão de Caçadores "Três Lagoas"* |
+| 34 | *%dº Batalhão de Caçadores "Grão-Pará"* |
+| 35 | *%dº Batalhão de Caçadores "Bragança"* |
+
+### `BRA_RCM_01` — Mechanized Cavalry Regiments
+Mechanized cavalry and armored reconnaissance regiments carrying official Army historical denominations and cavalry traditions.
+
+25 entries:
+
+| # | Name |
+|:--|:---|
+| 1 | *%dº Regimento de Cavalaria Mecanizada "Regimento Sá Britto"* |
+| 2 | *%dº Regimento de Cavalaria Mecanizada "Regimento João Manoel"* |
+| 3 | *%dº Regimento de Cavalaria Mecanizada "Regimento Forte de Santa Tecla"* |
+| 4 | *%dº Regimento de Cavalaria Mecanizada "Regimento Passo do Rosário"* |
+| 5 | *%dº Regimento de Cavalaria Mecanizada "Cavalaria da Legião de Tropas Ligeiras"* |
+| 6 | *%dº Regimento de Cavalaria Mecanizada "Regimento José de Abreu"* |
+| 7 | *%dº Regimento de Cavalaria Mecanizada "Regimento Brigadeiro Vasco Alves Pereira"* |
+| 8 | *%dº Regimento de Cavalaria Mecanizada "Regimento Conde de Porto Alegre"* |
+| 9 | *%dº Regimento de Cavalaria Mecanizada "Regimento João Propício"* |
+| 10 | *%dº Regimento de Cavalaria Mecanizada "Regimento Antônio João"* |
+| 11 | *%dº Regimento de Cavalaria Mecanizada "Regimento Marechal Dutra"* |
+| 12 | *%dº Regimento de Cavalaria Mecanizada "Regimento Marechal José Pessoa"* |
+| 13 | *%dº Regimento de Cavalaria Mecanizada "Regimento Anhanguera"* |
+| 14 | *%dº Regimento de Cavalaria Mecanizada "Regimento Lanceiros do Ponche Verde"* |
+| 15 | *%dº Regimento de Cavalaria Mecanizada "Regimento General Pitaluga"* |
+| 16 | *%dº Regimento de Cavalaria Mecanizada "Regimento Piragibe"* |
+| 17 | *%dº Regimento de Cavalaria Mecanizada "Regimento Solon Ribeiro"* |
+| 18 | *%dº Regimento de Cavalaria Mecanizada "Regimento Boa Vista"* |
+| 19 | *%dº Regimento de Cavalaria Mecanizada "Regimento San Martín"* |
+| 20 | *%dº Regimento de Cavalaria Mecanizada "Regimento Cidade de Campo Grande"* |
+| 21 | *%dº Regimento de Cavalaria Mecanizada "Regimento Bento Gonçalves"* |
+| 22 | *%dº Regimento de Cavalaria Mecanizada "Regimento Andrade Neves"* |
+| 23 | *%dº Regimento de Cavalaria Mecanizada "Regimento General Osório"* |
+| 24 | *%dº Regimento de Cavalaria Mecanizada "Regimento Dragões da Independência"* |
+| 25 | *%dº Regimento de Cavalaria Mecanizada "Regimento Centauros do Pampa"* |
+
+### `BRA_RIV_01` — Riverine Battalions
+Riverine assault and amphibious infantry battalions guarding the Amazon, Solimões, and Pantanal waterways.
+
+25 entries:
+
+| # | Name |
+|:--|:---|
+| 1 | *%dº Batalhão de Operações Ribeirinhas "Amazonas"* |
+| 2 | *%dº Batalhão de Operações Ribeirinhas "Grão-Pará"* |
+| 3 | *%dº Batalhão de Operações Ribeirinhas "Pantanal"* |
+| 4 | *%dº Batalhão de Operações Ribeirinhas "Solimões"* |
+| 5 | *%dº Batalhão de Operações Ribeirinhas "Tapajós"* |
+| 6 | *%dº Batalhão de Operações Ribeirinhas "Rio Madeira"* |
+| 7 | *%dº Batalhão de Operações Ribeirinhas "Mamoré-Guaporé"* |
+| 8 | *%dº Batalhão de Operações Ribeirinhas "Delta do Amazonas"* |
+| 9 | *%dº Batalhão de Operações Ribeirinhas "Médio Solimões"* |
+| 10 | *%dº Batalhão de Operações Ribeirinhas "Rio Negro"* |
+| 11 | *%dº Batalhão de Operações Ribeirinhas "Alto Paraguai"* |
+| 12 | *%dº Batalhão de Operações Ribeirinhas "Forte de Coimbra"* |
+| 13 | *%dº Batalhão de Operações Ribeirinhas "Javari"* |
+| 14 | *%dº Batalhão de Operações Ribeirinhas "Estreito de Óbidos"* |
+| 15 | *%dº Batalhão de Operações Ribeirinhas "Lagoa dos Patos"* |
+| 16 | *%dº Batalhão de Operações Ribeirinhas "Marajó"* |
+| 17 | *%dº Batalhão de Operações Ribeirinhas "Rio Xingu"* |
+| 18 | *%dº Batalhão de Operações Ribeirinhas "Tocantins-Araguaia"* |
+| 19 | *%dº Batalhão de Operações Ribeirinhas "Almirante Barroso"* |
+| 20 | *%dº Batalhão de Operações Ribeirinhas "Marcílio Dias"* |
+| 21 | *%dº Batalhão de Operações Ribeirinhas "Almirante Tamandaré"* |
+| 22 | *%dº Batalhão de Operações Ribeirinhas "Guarda-Marinha Greenhalgh"* |
+| 23 | *%dº Batalhão de Operações Ribeirinhas "Passagem de Humaitá"* |
+| 24 | *%dº Batalhão de Operações Ribeirinhas "Passo da Pátria"* |
+| 25 | *%dº Batalhão de Operações Ribeirinhas "Batalha do Riachuelo"* |
+
+### `BRA_ART_01` — Field Artillery Regiments
+Traditional field and mounted artillery regiments tracing the historical RAM and GAC lineages.
+
+27 entries:
+
+| # | Name |
+|:--|:---|
+| 1 | *%dº Regimento de Artilharia de Campanha "Regimento Floriano"* |
+| 2 | *%dº Regimento de Artilharia de Campanha "Regimento Deodoro"* |
+| 3 | *%dº Regimento de Artilharia de Campanha "Regimento Mallet"* |
+| 4 | *%dº Regimento de Artilharia de Campanha "Regimento Marquês de Barbacena"* |
+| 5 | *%dº Regimento de Artilharia de Campanha "Regimento Salomão da Rocha"* |
+| 6 | *%dº Regimento de Artilharia de Campanha "Regimento Marquês de Tamandaré"* |
+| 7 | *%dº Regimento de Artilharia de Campanha "Regimento Olinda"* |
+| 8 | *%dº Regimento de Artilharia de Campanha "Regimento Brigadeiro Gurjão"* |
+| 9 | *%dº Regimento de Artilharia de Campanha "Regimento Major Cantuária"* |
+| 10 | *%dº Regimento de Artilharia de Campanha "Regimento General Manoel Theóphilo"* |
+| 11 | *%dº Regimento de Artilharia de Campanha "Regimento Montese"* |
+| 12 | *%dº Regimento de Artilharia de Campanha "Regimento Barão de Jundiahy"* |
+| 13 | *%dº Regimento de Artilharia de Campanha "Regimento General Polidoro"* |
+| 14 | *%dº Regimento de Artilharia de Campanha "Regimento Fernão Dias"* |
+| 15 | *%dº Regimento de Artilharia de Campanha "Regimento General Sisson"* |
+| 16 | *%dº Regimento de Artilharia de Campanha "Regimento Visconde de São Leopoldo"* |
+| 17 | *%dº Regimento de Artilharia de Campanha "Regimento Potiguar"* |
+| 18 | *%dº Regimento de Artilharia de Campanha "Regimento Rondonópolis"* |
+| 19 | *%dº Regimento de Artilharia de Campanha "Regimento Barão de Batovy"* |
+| 20 | *%dº Regimento de Artilharia de Campanha "Regimento Bandeirante"* |
+| 21 | *%dº Regimento de Artilharia de Campanha "Regimento Monte Bastione"* |
+| 22 | *%dº Regimento de Artilharia de Campanha "Regimento Uruguaiana"* |
+| 23 | *%dº Regimento de Artilharia de Campanha "Regimento Agulhas Negras"* |
+| 24 | *%dº Regimento de Artilharia de Campanha "Regimento Artilharia de Bagé"* |
+| 25 | *%dº Regimento de Artilharia de Campanha "Regimento Severiano da Fonseca"* |
+| 26 | *%dº Regimento de Artilharia de Campanha "Regimento Humaitá"* |
+| 27 | *%dº Regimento de Artilharia de Campanha "Regimento Dom Pedro I"* |
 
 ---
 
