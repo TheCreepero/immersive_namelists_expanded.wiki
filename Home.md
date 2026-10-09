@@ -13,7 +13,7 @@
 |:---|:---|:---|:---|
 | [Germany (Wehrmacht)](Germany) | `GER` | 22 | `INEX_GER_names_divisions.txt` |
 | [Germany (Waffen-SS)](Germany-Waffen-SS) | `GER` | 10 | `INEX_GER_SS_names_divisions.txt` |
-| [Germany (Additional)](Germany-Additional) | `GER` | 19 | `INEX_GER_ADDITIONAL_names_divisions.txt` |
+| [Germany (Additional)](Germany-Additional) | `GER` | 24 | `INEX_GER_ADDITIONAL_names_divisions.txt` |
 | [Soviet Union](Soviet-Union) | `SOV` | 20 | `INEX_SOV_names_divisions.txt` |
 | [United Kingdom](United-Kingdom) | `ENG` | 28 | `INEX_ENG_names_divisions.txt` |
 | [France](France) | `FRA` | 20 | `INEX_FRA_names_divisions.txt` |
@@ -31,6 +31,7 @@
 | [Greece](Greece) | `GRE` | 28 | `INEX_GRE_names_divisions.txt` |
 | [Romania](Romania) | `ROM` | 29 | `INEX_ROM_names_divisions.txt` |
 | [Iran](Iran) | `PER` | 13 | `INEX_PER_names_divisions.txt` |
+| [Spain](Spain) | `SPR` | 38 | `INEX_SPR_names_divisions.txt` |
 
 ---
 
